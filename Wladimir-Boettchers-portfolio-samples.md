@@ -1,1 +1,1 @@
-Welcome to the my-projects-wladimir wiki!
+![Wlad](https://github.com/WladimirBoettcher/my-projects-wladimir/blob/main/Wladimir%20B%2B%C3%82ttcher.jpg)
